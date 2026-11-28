@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# App / lab artifacts
+node_modules/
+.env
+*.tar
